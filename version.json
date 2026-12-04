@@ -1,6 +1,6 @@
 {
-  "code": 10,
-  "version": "1.2.3",
+  "code": 12,
+  "version": "1.2.4",
   "url": "https://share.fnnas.net/s/f71429a434cb46b88f/kids-time-desk-debug.apk",
-  "notes": "修复备选任务下拉选不中；计划生成按备选库象限自动分类"
+  "notes": "计时器新增倒计时/秒表/番茄钟/循环提醒，支持多计时器并存"
 }
