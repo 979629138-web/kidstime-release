@@ -1,6 +1,6 @@
 {
-  "code": 6,
-  "version": "1.2.1",
+  "code": 8,
+  "version": "1.2.2",
   "url": "https://share.fnnas.net/s/f71429a434cb46b88f/kids-time-desk-debug.apk",
-  "notes": "进行中任务置顶并高亮；修复计划任务行窄屏显示错乱"
+  "notes": "预填更新清单地址，安装后自动检查更新"
 }
