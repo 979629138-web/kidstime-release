@@ -1,6 +1,6 @@
 {
-  "code": 14,
-  "version": "1.2.5",
+  "code": 16,
+  "version": "1.2.6",
   "url": "https://share.fnnas.net/s/f71429a434cb46b88f/kids-time-desk-debug.apk",
-  "notes": "修复应用内更新：jsDelivr 主源 + GitHub 备源，解决手机直连 GitHub 不稳定导致检查失败"
+  "notes": "修复后台不响铃：番茄钟/循环提醒预排完整通知链，加精确闹钟权限"
 }
