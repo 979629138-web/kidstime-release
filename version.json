@@ -1,6 +1,6 @@
 {
-  "code": 16,
-  "version": "1.2.6",
+  "code": 18,
+  "version": "1.2.7",
   "url": "https://share.fnnas.net/s/f71429a434cb46b88f/kids-time-desk-debug.apk",
-  "notes": "修复后台不响铃：番茄钟/循环提醒预排完整通知链，加精确闹钟权限"
+  "notes": "后台提醒修复：启动主动申请通知权限、计时器补响铃、前台守护服务+电池白名单引导"
 }
